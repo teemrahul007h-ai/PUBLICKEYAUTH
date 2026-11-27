@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "name": "1",
+    "key": "SOX-RES-VLTDYQ37",
+    "credits": 500,
+    "usedCredits": 0,
+    "maxUsers": 100,
+    "createdAt": 1795823438445
+  }
+]
